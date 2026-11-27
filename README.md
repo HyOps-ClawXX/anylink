@@ -10,11 +10,20 @@
 [![Docker pulls)](https://img.shields.io/docker/pulls/bjdgyc/anylink.svg)](https://hub.docker.com/r/bjdgyc/anylink)
 ![LICENSE](https://img.shields.io/github/license/bjdgyc/anylink)
 
-AnyLink 是一个企业级远程接入办公软件，可以支持多人同时在线使用。
+AnyLink 是一个企业级远程办公 sslvpn 的软件，可以支持多人同时在线使用。
 
 使用 AnyLink，你可以随时随地安全的访问你的内部网络。
 
 With AnyLink, you can securely access your internal network anytime and anywhere.
+
+## Repo
+
+> github: https://github.com/bjdgyc/anylink
+
+> gitee: https://gitee.com/bjdgyc/anylink
+
+> AnyLink升级版: https://github.com/wsczx/RemLink
+
 
 ## Sponsors
 
@@ -63,13 +72,6 @@ With AnyLink, you can securely access your internal network anytime and anywhere
   <img src="https://blog.yydy.link/upload/2026/02/yydy_2026-02-05_15-06-24.webp" alt="二维码2" width="240" />
 </p>
 
-
-## Repo
-
-> github: https://github.com/bjdgyc/anylink
-
-> gitee: https://gitee.com/bjdgyc/anylink
-
 ## Introduction
 
 AnyLink 基于 [ietf-openconnect](https://tools.ietf.org/html/draft-mavrogiannopoulos-openconnect-02)
@@ -104,7 +106,7 @@ tun/tap
 >
 > https://gitee.com/bjdgyc/anylink/releases
 >
-> 如果不会安装，可以提供有偿远程协助服务(1000 CNY)。添加QQ(68492170)联系我
+> 如果不会安装，可以提供有偿远程协助服务(200 CNY)。添加QQ(68492170)联系我
 >
 > 也可以添加QQ群 咨询群内大佬
 >
@@ -134,7 +136,7 @@ tun/tap
 git clone https://github.com/bjdgyc/anylink.git
 
 # docker编译 参考软件版本(不需要安装)
-# go 1.20.12
+# go 1.24
 # node v16.20.2
 # yarn 1.22.19
 
@@ -416,9 +418,9 @@ ipv4_end = "10.1.2.200"
 |    支持设备/平台    |       DockerHub       |                             阿里云镜像仓库                             |
 |:-------------:|:---------------------:|:---------------------------------------------------------------:|
 | x86_64/amd64  | bjdgyc/anylink:latest |     registry.cn-hangzhou.aliyuncs.com/bjdgyc/anylink:latest     |
-| x86_64/amd64  | bjdgyc/anylink:0.14.2 |     registry.cn-hangzhou.aliyuncs.com/bjdgyc/anylink:0.14.2     | 
+| x86_64/amd64  | bjdgyc/anylink:0.14.4 |     registry.cn-hangzhou.aliyuncs.com/bjdgyc/anylink:0.14.4     | 
 | armv8/aarch64 | bjdgyc/anylink:latest | registry.cn-hangzhou.aliyuncs.com/bjdgyc/anylink:arm64v8-latest | 
-| armv8/aarch64 | bjdgyc/anylink:0.14.2 | registry.cn-hangzhou.aliyuncs.com/bjdgyc/anylink:arm64v8-0.14.2 | 
+| armv8/aarch64 | bjdgyc/anylink:0.14.4 | registry.cn-hangzhou.aliyuncs.com/bjdgyc/anylink:arm64v8-0.14.4 | 
 
 ### docker 镜像源地址
 
